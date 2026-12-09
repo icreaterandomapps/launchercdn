@@ -1,0 +1,109 @@
+{
+  "apps": [
+    {
+      "name": "Misc Files",
+      "repo": "icreaterandomapps/misc-files",
+      "releases": "all",
+      "tree": true,
+      "note": "every exe/zip/7z from EVERY release: ChromiumXP, acsiidount (dos + win), text2exe, jdk21, linux0.11, office4.2, and the 8 test3d exes + zip"
+    },
+    {
+      "name": "mfile",
+      "repo": "icreaterandomapps/mfile",
+      "releases": "all",
+      "note": "0.1 and 0.3STABLE both ship mfile.exe"
+    },
+    {
+      "name": "Pascal Projects",
+      "repo": "icreaterandomapps/pascalprojects",
+      "releases": "all",
+      "note": "calculator.exe, cmatrix.exe, snake.exe"
+    },
+    {
+      "name": "Mobility",
+      "repo": "icreaterandomapps/Mobility",
+      "releases": "all",
+      "note": "Mobility.exe"
+    },
+    {
+      "name": "TextReverser",
+      "repo": "icreaterandomapps/TextReverser",
+      "releases": "all",
+      "note": "TextReverser.exe"
+    },
+    {
+      "name": "CMatrix for Windows",
+      "repo": "icreaterandomapps/cmatrix-windows",
+      "releases": "all",
+      "note": "CMatrixSetup.exe"
+    },
+    {
+      "name": "Emuify",
+      "repo": "icreaterandomapps/Emuify",
+      "releases": "all",
+      "note": "Emuify.NoTools.7z, Emuify.WithTools.7z, android-21.zip"
+    },
+    {
+      "name": "Crossy Road PC",
+      "repo": "icreaterandomapps/CrossyRoadPC",
+      "releases": "all",
+      "note": "CrossyroadINstall.zip"
+    },
+    {
+      "name": "PlayMapsCube",
+      "repo": "icreaterandomapps/PlayMapsCube",
+      "releases": "all",
+      "note": "PlayMapsCube_site_offline.2.zip"
+    },
+    {
+      "name": "File From The Future",
+      "repo": "icreaterandomapps/file-from-the-future",
+      "releases": "all",
+      "note": "File_From_The_Future.zip"
+    },
+    {
+      "name": "ISO Archive",
+      "repo": "icreaterandomapps/iso-archive",
+      "releases": "all",
+      "note": "linux0.11.7z (XP47.iso shows if you add .iso to Filter)"
+    },
+    {
+      "name": "WindosG",
+      "repo": "icreaterandomapps/WindosG",
+      "releases": "all",
+      "note": "release 1.0 has no assets yet - future exe drops appear automatically"
+    },
+    {
+      "name": "PaperOS",
+      "repo": "icreaterandomapps/PaperOS",
+      "releases": "all",
+      "note": "paperos.iso - shows if you add .iso to Filter"
+    },
+    {
+      "name": "XP43",
+      "repo": "icreaterandomapps/XP43",
+      "releases": "all",
+      "note": "XP43.iso - shows if you add .iso to Filter"
+    },
+    {
+      "name": "Old Grass Block",
+      "repo": "icreaterandomapps/old-grass-block",
+      "releases": "all"
+    },
+    {
+      "name": "Register",
+      "repo": "icreaterandomapps/register",
+      "releases": "all"
+    },
+    {
+      "name": "My Website",
+      "repo": "icreaterandomapps/icreaterandomapps.github.io",
+      "releases": "all"
+    },
+    {
+      "name": "Profile",
+      "repo": "icreaterandomapps/icreaterandomapps",
+      "releases": "all"
+    }
+  ]
+}
